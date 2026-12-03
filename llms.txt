@@ -5,6 +5,8 @@
 > cryptographic age credential from the Signet app instead, without the site
 > ever seeing personal data.
 
+Needs: A browser. A proof from the Signet app, delivered by a same-origin sender you supply. One request to a verification bot unless verifierCheckUrl is null. No money.
+
 For websites that need to gate content by age range (adult content, age
 brackets for minors) without running their own verification flow. A single
 function call opens a modal, waits for a signed response on a same-origin

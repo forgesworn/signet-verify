@@ -2,6 +2,8 @@
 
 Add privacy-preserving age verification to any website. One script tag, one function call. No personal data collected.
 
+**Needs:** A browser. A proof from the Signet app, delivered by a same-origin sender you supply. One request to a verification bot unless verifierCheckUrl is null. No money.
+
 `verifyAge` is the listening half of a same-browser exchange: it opens a modal and waits for a signed response message from a sender in the same origin. This package does not include that sender, and `verifyAge` does not hand the page the request ID the sender needs. See [What posts the response](#what-posts-the-response).
 
 ## Install
